@@ -43,6 +43,7 @@
 
   /* توهج محيطي حيّ مأخوذ من الفيديو يملأ كامل أبعاد الشاشة */
   #ambient {
+    display: none;
     position: fixed;
     inset: 0;
     width: 100vw;
@@ -536,7 +537,7 @@ function renderLoop() {
   if (vid.readyState >= 2 && !vid.paused) {
     const vw = vid.videoWidth || 1080;
     const vh = vid.videoHeight || 1920;
-    ambCtx.drawImage(vid, 0, 0, vw, vh * CONFIG.cropRatio, 0, 0, 160, 160);
+    // ambCtx.drawImage(vid, 0, 0, vw, vh * CONFIG.cropRatio, 0, 0, 160, 160);
   }
 
   // رسم النجوم المتلألئة
